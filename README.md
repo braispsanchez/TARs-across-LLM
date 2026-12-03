@@ -21,6 +21,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - Brais Pociña-Sánchez (University of A Coruña, Spain)
 - Jesús López-Rodríguez (University of A Coruña, Spain)
+- Laura Varela-Candamio (University of A Coruña, Spain)
 
 ## Referencias
 
